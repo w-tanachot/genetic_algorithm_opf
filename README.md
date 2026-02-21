@@ -2,6 +2,8 @@
 
 This project implements a **Genetic Algorithm (GA)** to solve the **Optimal Power Flow (OPF)** problem using **PowerWorld Simulator**. The Python script automates the simulation via the COM interface (`win32com.client`) to find the optimal active power generation (`GenMW`) configuration that minimizes the total generation cost while strictly maintaining all system constraints.
 
+> **Note:** This codebase represents a conceptual implementation inspired by the research paper: *"Optimal Power Flow with Applications of Genetic Algorithm and PowerWorld Simulator"*, available on IEEE Xplore: [https://ieeexplore.ieee.org/document/10561936/]
+
 ## 🚀 Concept & Features
 
 The algorithm uses continuous variable encoding to represent the generation outputs. It evaluates the fitness (investment cost) by combining actual production costs from PowerWorld with heavy penalty functions for any system constraint violations.
